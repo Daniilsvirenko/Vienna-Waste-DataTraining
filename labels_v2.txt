@@ -1,0 +1,6 @@
+Altpapier
+Biomuell
+Glas
+Plastik_Rigid
+Plastik_Soft
+Restmuell
